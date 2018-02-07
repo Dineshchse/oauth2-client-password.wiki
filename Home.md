@@ -21,6 +21,7 @@ password : pass123
 #### Go to Headers tab
 Content-Type: application/json
 Payload:
+
 `{`
     `"username":"dinesh",`
     `"password":"optym123",`
